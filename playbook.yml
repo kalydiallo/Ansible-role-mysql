@@ -1,0 +1,8 @@
+---
+  
+  - name: Deploy a Web Application
+    hosts: node1,  node3
+    roles:
+      - python
+      - mysql_db
+      - flask_web
